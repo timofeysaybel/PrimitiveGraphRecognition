@@ -1,0 +1,9 @@
+[submodule "graph"]
+	path = graph
+	url = git@github.com:timofeysaybel/PrimitiveGraph.git
+[submodule "text"]
+	path = text
+	url = git@github.com:timofeysaybel/PrimitiveGraphText.git
+[submodule "gnn"]
+	path = gnn
+	url = git@github.com:timofeysaybel/PrimitiveGraphGNN.git
